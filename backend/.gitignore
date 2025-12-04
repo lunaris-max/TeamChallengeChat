@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# environment
+.env
+.env.*
+!.env.example
+
+# logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# build output
+dist/
+build/
+
+# coverage
+coverage/
+
+# editor folders
+.vscode/
+.idea/
+
+# system files
+.DS_Store
+Thumbs.db

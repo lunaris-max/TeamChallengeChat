@@ -1,0 +1,28 @@
+# pnpm
+node_modules/
+.pnpm-store/
+.pnpm-debug.log
+
+# lockfile
+pnpm-lock.yaml
+
+# local env
+.env
+.env.*
+!.env.example
+
+# editor
+.vscode/
+.idea/
+
+# system files
+.DS_Store
+Thumbs.db
+
+# build output
+dist/
+build/
+
+# logs
+logs/
+*.log
